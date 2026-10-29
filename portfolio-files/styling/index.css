@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+@media (min-width: 768px) {
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        width: 100%;
+        max-width: 100px;
+    }
+
+    .nav-items-container {
+        flex: 1;
+    }
+
+    .nav-items {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        list-style: none;
+    }
+}
+
+nav {
+    background: #29B473;
+}
+
+.nav-items {
+    font-family: Instrument Sans;
+    color: white;
+    font-weight: 600;
+}
