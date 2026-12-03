@@ -1,10 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iceland&display=swap');
 
 @media (min-width: 768px) {
 
+    /*====================| HERO |====================*/
+    #hero {
+        padding: 50px;
+    }
+
+    .hero-container {
+        max-width: 1200px;
+        justify-self: center;
+    }
+
+    #hero-text {
+        width: 100%;
+    }
+
+    #hero h1 {
+        font-size: 80px;
+    }
+    /*^^^^^^^^^^^^^^^^^^^^| HERO |^^^^^^^^^^^^^^^^^^^^*/
+
+    /*====================| NAV |====================*/
     .nav-bar {
         display: flex;
         align-items: center;
+        justify-content: center;
     }
 
     .logo {
@@ -14,6 +36,8 @@
 
     .nav-items-container {
         flex: 1;
+        width: 100%;
+        max-width: 1200px;
     }
 
     .nav-items {
@@ -22,6 +46,38 @@
         justify-content: space-evenly;
         list-style: none;
     }
+    /*^^^^^^^^^^^^^^^^^^^^| NAV |^^^^^^^^^^^^^^^^^^^^*/
+
+    .main-container {
+        width: 100%;
+        max-width: 1200px;
+        justify-self: center;
+    }
+
+    .home-h2 {
+        font-size: 3em;
+    }
+
+    /*====================| FOCUSES |====================*/
+    #focuses-container {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .focus-icon {
+        max-width: 100%;
+        height: auto;
+    }
+    /*^^^^^^^^^^^^^^^^^^^^| FOCUSES |^^^^^^^^^^^^^^^^^^^^*/
+}
+
+/*============| FONTS |============*/
+h2 {
+    font-family: Iceland;
+}
+
+h3, li {
+    font-family: Instrument Sans;
 }
 
 nav {
@@ -32,4 +88,57 @@ nav {
     font-family: Instrument Sans;
     color: white;
     font-weight: 600;
+}
+
+
+/*============| HERO |============*/
+#hero h1 {
+    font-family: Iceland;
+    color: white;
+}
+
+#hero h2 {
+    color: white;
+}
+
+#hero {
+    background: #006838;
+}
+
+#hello-there {
+    display: inline-block;
+    border-right: 5px solid white;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    max-width: fit-content;
+    animation:
+        typing 3s steps(12),
+        cursor .4s step-end infinite alternate;
+}
+
+
+/*============| ICONS |============*/
+.focus-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+/*============| PROGRAMS |============*/
+#programs {
+    background-color: #006838;
+    width: 100%;
+    color: white;
+}
+
+/*============| ANIMATIONS |============*/
+@keyframes cursor {
+    50% { border-color: transparent; }
+}
+
+@keyframes typing {
+    from { width: 0; }
 }
