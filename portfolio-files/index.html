@@ -21,56 +21,108 @@
                 </ul>
             </div>
         </nav>
-        <h1>Hi, I'm Josh</h1>
-        <h3>I'm an aspiring web designer and developer with a focus in delivering visually appealing and accesible
-            designs. I'm a senior at the University of Connecticut studying web/interactive media design with a minor in
-            computer science. No matter the subject matter or goal, I'm open to helping you deliver effectively.</h3>
-        <button>My Work</button>
+        <div id="hero">
+            <div class="hero-container">
+                <div id="hero-text">
+                    <h1 id="hello-there">Hi, I'm Josh</h1>
+                    <h2 id="intro">I'm a web designer and developer with a focus in delivering visually appealing and accesible
+                        designs. I'm a senior at the University of Connecticut studying web/interactive media design with a minor in
+                        computer science. No matter the subject matter or goal, I'm open to helping you deliver effectively.</h2>
+                </div>
+                <button>My Work</button>
+            </div>
+        </div>
     </header>
     <main>
-        <section id="focuses">
-            <h2>My focuses</h2>
-            <div class="home-section-div">
-                <h4>Web Design & Frontend Development</h4>
-            </div>
-            <div class="home-section-div">
-                <h4>UI/UX Design</h4>
-            </div>
-            <div class="home-section-div">
-                <h4>Graphic Design</h4>
-            </div>
-        </section>
-        <section id="programs">
-            <h2>My skills</h2>
-            <ul>
-                <h4>Coding/Programming</h4>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>TypeScript</li>
-                <li>Python</li>
-                <li>React &amp; React Native</li>
-                <li>GitHub &amp; Git</li>
-            </ul>
-            <ul>
-                <h4>Design</h4>
-                <li>WordPress</li>
-                <li>Figma</li>
-                <li>Adobe Photoshop</li>
-                <li>Adobe Illustrator</li>
-                <li>Adobe Premiere Pro</li>
-                <li>Adobe InDesign</li>
-                <li>Adobe Animate</li>
-            </ul>
-            <ul>
-                <h4>Knowledge</h4>
-                <li>Frontend Development</li>
-                <li>Accessibility</li>
-                <li>Web Optimization</li>
-                <li>Responsive Design</li>
-                <li>User Research</li>
-            </ul>
-        </section>
+        <div class="main-container">
+            <section id="focuses">
+                <h2 class="home-h2">My focuses</h2>
+                <div id="focuses-container">
+                    <div class="focus-area">
+                        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="focus-icon">
+                            <circle cx="50" cy="50" r="50" fill="#006838"/>
+                            <path d="M29 27H70.4186C72.6277 27 74.4186 28.7909 74.4186 31V54C74.4186 56.2091 72.6277 58 70.4186 58H29C26.7909 58 25 56.2091 25 54V31C25 28.7909 26.7909 27 29 27Z" fill="#001A0E" stroke-width="2" stroke="white"/>
+                            <path d="M52.8425 36.9678L46.703 49.2469" stroke="white"/>
+                            <path d="M43.9535 39.0465L40.1163 42.8837L43.9535 46.7209" stroke="white"/>
+                            <path d="M55.4651 46.7209L59.3023 42.8837L55.4651 39.0465" stroke="white"/>
+                            <path d="M31.1923 61H67.1538L75 73H24L31.1923 61Z" fill="white"/>
+                        </svg>
+                        <h3>Web Design & Development</h3>
+                    </div>
+                    <div class="focus-area">
+                        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="focus-icon">
+                            <circle cx="50" cy="50" r="50" fill="#006838"/>
+                            <use xlink:href="#stroke0_19_16" fill="#001A0E"/>
+                            <mask id="stroke1_19_16" fill="white">
+                            <use xlink:href="#stroke0_19_16"/>
+                            </mask>
+                            <path d="M23.3752 30.5938L42.3452 80.2386C43.5009 83.2632 47.183 84.4084 49.8503 82.5728L67.0396 70.7435C69.0315 69.3728 69.757 66.7731 68.763 64.569L50.6408 24.3853C49.7343 22.3753 47.6182 21.1964 45.432 21.4834L27.395 23.8516C24.1913 24.2722 22.2219 27.5755 23.3752 30.5938Z" stroke-width="2" stroke="white" mask="url(#stroke1_19_16)"/>
+                            <path d="M47.2286 20.4834C49.4148 20.1964 51.5309 21.3753 52.4374 23.3853L70.5596 63.569C71.5536 65.7731 70.828 68.3728 68.8362 69.7435L51.6469 81.5728C48.9795 83.4084 45.2975 82.2632 44.1417 79.2386L25.1718 29.5938C24.0185 26.5755 25.9879 23.2722 29.1915 22.8516L47.2286 20.4834Z" fill="#001A0E"/>
+                            <mask id="stroke2_19_16" fill="white">
+                            <path d="M31.5483 36.5203C30.1629 32.833 32.3975 28.7798 36.2551 27.9829L45.9208 25.9864C48.5299 25.4475 51.1559 26.8289 52.1897 29.2843C53.4069 32.1752 52.0018 35.501 49.0805 36.6434L39.8886 40.238C36.5582 41.5404 32.806 39.8678 31.5483 36.5203Z"/>
+                            </mask>
+                            <path d="M39.8886 40.238L49.0805 36.6434C52.0018 35.501 53.4069 32.1752 52.1897 29.2843C51.1559 26.8289 48.5299 25.4475 45.9208 25.9864L36.2551 27.9829C32.3975 28.7798 30.1629 32.833 31.5483 36.5203C32.806 39.8678 36.5582 41.5404 39.8886 40.238Z" stroke-width="2" stroke="#2FB1F3" mask="url(#stroke2_19_16)"/>
+                            <path d="M43.4811 60.6023L45.3489 46.5935" stroke-linecap="round" stroke="#FF3FBF"/>
+                            <path d="M45.3029 46.5756L49.3223 45.7718" stroke-linecap="round" stroke="#FF3FBF"/>
+                            <path d="M49.6359 45.6695L51.4161 39.4387" stroke-width="0.8" stroke-linecap="round" stroke="#FF3FBF"/>
+                            <path d="M51.1913 39.8455L53.0666 36" stroke-width="0.6" stroke-linecap="round" stroke="#FF3FBF"/>
+                            <rect x="47.9106" y="15" width="23" height="14" fill="white"/>
+                            <path d="M49.217 33.5395L49.0595 24.7517L54.7864 26.74L49.217 33.5395Z" fill="white"/>
+                            <rect x="59.376" y="60.7162" width="13" height="15" transform="rotate(-61.5954 59.376 60.7162)" fill="white"/>
+                            <rect x="51.4594" y="56.4349" width="5" height="15" transform="rotate(-61.5954 51.4594 56.4349)" fill="white"/>
+                            <rect x="66.3972" y="70.6047" width="6.02715" height="10.9079" transform="rotate(-129.434 66.3972 70.6047)" fill="white"/>
+                            <defs>
+                            <path id="stroke0_19_16" d="M45.432 21.4834C47.6182 21.1964 49.7343 22.3753 50.6408 24.3853L68.763 64.569C69.757 66.7731 69.0315 69.3728 67.0396 70.7435L49.8503 82.5728C47.183 84.4084 43.5009 83.2632 42.3452 80.2386L23.3752 30.5938C22.2219 27.5755 24.1913 24.2722 27.395 23.8516L45.432 21.4834Z"/>
+                            </defs>
+                        </svg>
+                        <h3>UI/UX Design</h3>
+                    </div>
+                    <div class="focus-area">
+                        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="focus-icon">
+                            <circle cx="50" cy="50" r="50" fill="#006838"/>
+                            <rect x="28" y="23" width="34" height="53" fill="white"/>
+                            <rect x="66" y="54.2" width="24.6" height="6" transform="rotate(-90 66 54.2)" fill="white"/>
+                            <rect x="66" y="28.4" width="5.4" height="6" transform="rotate(-90 66 28.4)" fill="white"/>
+                            <path d="M69.0001 61.4L66.402 55.55L71.5982 55.55L69.0001 61.4Z" fill="white"/>
+                            <rect x="45" y="34" width="11" height="23" fill="black"/>
+                            <circle cx="39" cy="40" r="8" fill="#29B473"/>
+                            <circle cx="46.5" cy="52.5" r="12.5" fill="#006838" fill-opacity="0.62"/>
+                        </svg>
+                        <h3>Graphic Design</h3>
+                    </div>
+                </div>
+            </section>
+            <section id="programs">
+                <h2 class="home-h2">My skills</h2>
+                <ul>
+                    <h3>Coding/Programming</h3>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript &amp; TypeScript</li>
+                    <li>Python</li>
+                    <li>React &amp; React Native</li>
+                    <li>GitHub &amp; Git</li>
+                </ul>
+                <ul>
+                    <h3>Design</h3>
+                    <li>WordPress</li>
+                    <li>Figma</li>
+                    <li>Adobe Photoshop</li>
+                    <li>Adobe Illustrator</li>
+                    <li>Adobe Premiere Pro</li>
+                    <li>Adobe InDesign</li>
+                    <li>Adobe Animate</li>
+                </ul>
+                <ul>
+                    <h3>Knowledge</h3>
+                    <li>Frontend Development</li>
+                    <li>Accessibility</li>
+                    <li>Web Optimization</li>
+                    <li>Responsive Design</li>
+                    <li>User Research</li>
+                </ul>
+            </section>
+        </div>
     </main>
     <footer>
         <h3>Joshua Cummings</h3>
