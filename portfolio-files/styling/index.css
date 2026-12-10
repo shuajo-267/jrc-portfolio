@@ -46,17 +46,30 @@
         justify-content: space-evenly;
         list-style: none;
     }
+
+    .nav-items a {
+        color: white;
+        text-decoration: none;
+    }
     /*^^^^^^^^^^^^^^^^^^^^| NAV |^^^^^^^^^^^^^^^^^^^^*/
 
+    /*====================| MAIN |====================*/
     .main-container {
         width: 100%;
-        max-width: 1200px;
         justify-self: center;
     }
 
     .home-h2 {
         font-size: 3em;
     }
+    /*^^^^^^^^^^^^^^^^^^^^| MAIN |^^^^^^^^^^^^^^^^^^^^*/
+
+    /*====================| SECTIONS |====================*/
+    .section-wrapper {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+    /*^^^^^^^^^^^^^^^^^^^^| SECTIONS |^^^^^^^^^^^^^^^^^^^^*/
 
     /*====================| FOCUSES |====================*/
     #focuses-container {
@@ -69,11 +82,60 @@
         height: auto;
     }
     /*^^^^^^^^^^^^^^^^^^^^| FOCUSES |^^^^^^^^^^^^^^^^^^^^*/
+
+    /*====================| SKILLS |====================*/
+    #skills-row {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    #skills-row h3 {
+        margin-top: 0;
+    }
+
+    #skills-row ul {
+        margin-top: 0;
+        margin-bottom: 40px;
+    }
+
+    #skills-1 {
+        animation: fadeLeft 2s forwards;
+    }
+
+    #skills-2 {
+        animation: fadeUp 2s forwards;
+    }
+
+    #skills-3 {
+        animation: fadeRight 2s forwards;
+    }
+
+    /*^^^^^^^^^^^^^^^^^^^^| SKILLS |^^^^^^^^^^^^^^^^^^^^*/
+
+}
+
+body {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
 }
 
 /*============| FONTS |============*/
 h2 {
     font-family: Iceland;
+    animation: fadeLeft 2s forwards ease-in;
+}
+
+h3, button {
+    animation: fadeLeft 2s forwards ease-in;
 }
 
 h3, li {
@@ -125,14 +187,85 @@ nav {
     align-items: center;
     width: 100%;
     max-width: 400px;
+    transform: translateY(0);
+    transition: transform 1s ease-in-out;
 }
 
-/*============| PROGRAMS |============*/
+.focus-area:hover {
+    transform: translateY(-10px);
+}
+
+.focus-area h3 {
+    animation: fadeLeft 2s forwards ease-in-out
+}
+
+svg {
+    animation: rollIn 2s ease-in;
+}
+
+/*====================| SECTIONS |====================*/
+section {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.section-wrapper {
+    width: 100%;
+    max-width: 1200px;
+}
+
 #programs {
     background-color: #006838;
     width: 100%;
     color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
+
+#reach-out {
+    text-align: center;
+}
+/*^^^^^^^^^^^^^^^^^^^^| SECTIONS |^^^^^^^^^^^^^^^^^^^^*/
+
+/*====================| BUTTON |====================*/
+button {
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #00331b;
+    border: none;
+    color: white;
+    font-family: Iceland;
+    font-size: 20px;
+    transition: background-color 0.5s ease-in-out;
+    transition: color 0.5s ease-in-out;
+    font-weight: 800;
+}
+
+button:hover {
+    background-color: #29B473;
+    color: #00331b;
+    cursor: pointer;
+}
+/*^^^^^^^^^^^^^^^^^^^^| BUTTON |^^^^^^^^^^^^^^^^^^^^*/
+
+/*====================| FOOTER |====================*/
+footer {
+    background-color: #00331b;
+    color: white;
+    margin-top: auto;
+}
+
+.footer-wrapper {
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/*^^^^^^^^^^^^^^^^^^^^| FOOTER |^^^^^^^^^^^^^^^^^^^^*/
 
 /*============| ANIMATIONS |============*/
 @keyframes cursor {
@@ -141,4 +274,43 @@ nav {
 
 @keyframes typing {
     from { width: 0; }
+}
+
+@keyframes iconHover {
+    from { transform: translateY(0); }
+    to { transform: translateY(-5px); }
+}
+
+@keyframes fadeLeft {
+    from { 
+        transform: translateX(-50px);
+        opacity: 0;
+     }
+    to { transform: translateX(0); }
+}
+
+@keyframes fadeRight {
+    from { 
+        transform: translateX(50px);
+        opacity: 0;
+     }
+    to { transform: translateX(0); }
+}
+
+@keyframes fadeUp {
+    from { 
+        transform: translateY(50px);
+        opacity: 0;
+     }
+    to { transform: translateY(0); }
+}
+
+@keyframes rollIn {
+    from {
+        transform: translateX(-100%) rotate(-360deg);
+        opacity: 0;
+    }
+    to { 
+        transform: translateX(0) rotate(0deg);
+     }
 }
