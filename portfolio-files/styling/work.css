@@ -59,7 +59,6 @@ p, li {
     font-family: Instrument Sans;
 }
 
-
 nav {
     background: #29B473;
 }
@@ -77,6 +76,11 @@ nav {
 
 nav {
     background: #29B473;
+}
+
+.main-wrapper a {
+    color: black;
+    text-decoration: none;
 }
 
 footer {
