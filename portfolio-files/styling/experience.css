@@ -2,6 +2,7 @@
 
 @media (min-width: 768px) {
 
+    /*VV| NAV |VV*/
     .nav-bar {
         display: flex;
         align-items: center;
@@ -23,9 +24,15 @@
         list-style: none;
     }
 
-    #pdf-embed {
+    .nav-items a {
+        color: white;
+        text-decoration: none;
+    }
+    /*^^| NAV |^^*/
+
+    iframe {
         display: flex;
-        justify-content: center;
+        justify-self: center;
     }
 }
 
