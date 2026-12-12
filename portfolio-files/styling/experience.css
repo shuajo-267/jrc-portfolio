@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iceland&display=swap');
+
+@media (min-width: 768px) {
+
+    /*====================| NAV |====================*/
+    .nav-bar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logo {
+        width: 100%;
+        max-width: 100px;
+    }
+
+    .nav-items-container {
+        flex: 1;
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    .nav-items {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        list-style: none;
+    }
+
+    .nav-items a {
+        color: white;
+        text-decoration: none;
+    }
+    /*^^^^^^^^^^^^^^^^^^^^| NAV |^^^^^^^^^^^^^^^^^^^^*/
+
+
+    iframe {
+        display: flex;
+        justify-self: center;
+    }
+}
+
+body {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1 {
+    font-family: Iceland;
+    font-size: 50px;
+    margin-left: 10%;
+}
+
+nav {
+    background: #29B473;
+}
+
+.nav-items {
+    font-family: Instrument Sans;
+    color: white;
+    font-weight: 600;
+}
+
+/*====================| FOOTER |====================*/
+footer {
+    display: flex;
+    background-color: #00331b;
+    color: white;
+    margin-top: auto;
+}
+
+.footer-wrapper {
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+/*^^^^^^^^^^^^^^^^^^^^| FOOTER |^^^^^^^^^^^^^^^^^^^^*/

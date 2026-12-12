@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iceland&display=swap');
+
+@media (min-width: 768px) {
+
+    .nav-bar {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        width: 100%;
+        max-width: 100px;
+    }
+
+    .nav-items-container {
+        flex: 1;
+    }
+
+    .nav-items {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        list-style: none;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+    }
+
+    .main-wrapper {
+        display: grid;
+        grid-template-columns: 25rem 25rem;
+    }
+}
+
+body {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-family: Iceland;
+    font-size: 50px;
+    margin-left: 10%;
+}
+
+h2 {
+    font-family: Iceland;
+}
+
+p, li {
+    font-family: Instrument Sans;
+}
+
+nav {
+    background: #29B473;
+}
+
+.nav-items {
+    font-family: Instrument Sans;
+    color: white;
+    font-weight: 600;
+}
+
+.nav-items a {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    background: #29B473;
+}
+
+.main-wrapper a {
+    color: black;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #00331b;
+    color: white;
+    margin-top: auto;
+}
+
+.footer-wrapper {
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
